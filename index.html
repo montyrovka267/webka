@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ПіксельФікс — ремонт комп'ютерів і ноутбуків</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon"> 
+          <svg viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="20" cy="20" r="13" fill="none" stroke="#e08a3c" stroke-width="3"/>
+            <path d="M15 12v17M15 14h6a4 4 0 0 1 0 8h-6" fill="none" stroke="#e08a3c" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo__text">Піксель<span>Фікс</span></span>
+      </a>
+
+      <!-- Чекбокс та іконка бургера -->
+      <input type="checkbox" id="burger-toggle" class="burger-toggle" aria-label="Відкрити меню">
+      <label for="burger-toggle" class="burger-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Навігація -->
+      <nav class="nav">
+        <a href="#works">Роботи</a>
+        <a href="#prices">Ціни</a>
+        <a href="#reviews">Відгуки</a>
+        <a href="#about">Про нас</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+
+      <a href="tel:+380000000000" class="btn btn--primary btn--small header__btn">Подзвонити</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <h1>Ваш ноутбук глючить?<br><span>Ми його оживимо.</span></h1>
+        <p>Ремонт комп'ютерів і ноутбуків: чистка, заміна деталей, відновлення даних, встановлення Windows. Діагностика безкоштовна, ціну називаємо до початку роботи.</p>
+        <div class="hero__buttons">
+          <button type="button" class="btn btn--primary btn--lg">Замовити ремонт</button>
+          <button type="button" class="btn btn--ghost btn--lg">Наші роботи</button>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__glow"></div>
+        <div class="laptop">
+          <div class="laptop__screen">
+            <div class="laptop__circle">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#e6e6e6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+          <div class="laptop__base"></div>
+        </div>
+
+        <div class="badge badge--rating">
+          <strong>Рейтинг&nbsp; 4.8</strong>
+          <small>80+ відгуків</small>
+        </div>
+        <div class="badge badge--fast">
+          <strong>Швидкий ремонт</strong>
+          <small>до 30 хвилин</small>
+        </div>
+        <div class="badge badge--warranty">
+          <strong>Гарантія</strong>
+          <small>до 12 місяців</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ВИКОНАНІ РОБОТИ -->
+  <section class="section section--light" id="works">
+    <div class="container">
+      <h2 class="section__title">Виконані роботи</h2>
+      <p class="section__lead">Кілька свіжих ремонтів.<br>Кожен пристрій повертаємо з гарантією.</p>
+
+      <div class="works">
+        <article class="work card">
+          <img class="work__img" src="img/laptop-motherboard-repair.webp" alt="Ремонт материнської плати після залиття" width="760" height="570" loading="lazy" decoding="async">
+          <h3>Ноутбук не вмикався після залиття</h3>
+          <span class="work__type">Ремонт материнської плати</span>
+          <div class="work__bar"></div>
+          <p>Готово за 2 дні.<br>Дані збережено.</p>
+        </article>
+
+        <article class="work card">
+          <img class="work__img" src="img/pc-cleaning-thermal-paste.webp" alt="Чистка від пилу і нова термопаста" width="760" height="570" loading="lazy" decoding="async">
+          <h3>ПК гудів і вимикався від перегріву</h3>
+          <span class="work__type">Чистка, нова термопаста</span>
+          <div class="work__bar"></div>
+          <p>Температура впала на 28°C.</p>
+        </article>
+
+        <article class="work card">
+          <img class="work__img" src="img/hdd-data-recovery.webp" alt="Відновлення даних з диска" width="760" height="570" loading="lazy" decoding="async">
+          <h3>Диск не визначався, зникли фото</h3>
+          <span class="work__type">Відновлення даних</span>
+          <div class="work__bar"></div>
+          <p>Повернули 96% файлів.</p>
+        </article>
+
+        <article class="work card">
+          <img class="work__img" src="img/laptop-ssd-upgrade.webp" alt="Заміна диска на SSD" width="760" height="570" loading="lazy" decoding="async">
+          <h3>Ноутбук тормозив, довго вантажився</h3>
+          <span class="work__type">SSD + чиста Windows</span>
+          <div class="work__bar"></div>
+          <p>Запуск за<br>12 секунд.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- СЕКЦІЯ З ФОНОВИМ ЗОБРАЖЕННЯМ -->
+  <section class="promo">
+    <div class="container promo__inner">
+      <h2 class="promo__title">Принесіть техніку на безкоштовну діагностику</h2>
+      <p class="promo__text">Працюємо з понеділка по суботу з 10:00 до 19:00. Причину поломки та ціну назвемо до початку ремонту.</p>
+      <a class="btn btn--primary btn--lg" href="tel:+380000000000">Записатися на діагностику</a>
+    </div>
+  </section>
+
+  <!-- ЦІНИ -->
+  <section class="section section--light" id="prices">
+    <div class="container">
+      <h2 class="section__title">Ціни на популярні послуги</h2>
+      <p class="section__lead">Орієнтовна вартість роботи. Точну суму скажемо<br>після безкоштовної діагностики, до початку ремонту.</p>
+
+      <div class="table-wrap" tabindex="0" role="region" aria-labelledby="prices-caption">
+        <table class="prices-table">
+          <caption id="prices-caption">Ціни на популярні послуги</caption>
+          <thead>
+            <tr>
+              <th scope="col">Послуга</th>
+              <th scope="col">Що входить</th>
+              <th scope="col">Вартість</th>
+              <th scope ="col">*</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Діагностика</th>
+              <td>Знайдемо причину поломки</td>
+              <td class="price__cost"><b class="price__free">Безкоштовно</b></td>
+            </tr>
+            <tr>
+              <th scope="row">Чистка від пилу + нова термопаста</th>
+              <td>Ноутбук або ПК, якщо гріється і гуде</td>
+              <td class="price__cost"><b>від 450 грн</b></td>
+            </tr>
+            <tr>
+              <th scope="row">Встановлення Windows + драйвери</th>
+              <td>З налаштуванням і базовими програмами</td>
+              <td class="price__cost"><b>від 350 грн</b></td>
+            </tr>
+            <tr>
+              <th scope="row">Заміна HDD на SSD</th>
+              <td>Робота, диск оплачується окремо</td>
+              <td class="price__cost"><b>від 300 грн</b></td>
+            </tr>
+            <tr>
+              <th scope="row">Заміна клавіатури або матриці</th>
+              <td>Робота, запчастина окремо</td>
+              <td class="price__cost"><b>від 400 грн</b></td>
+            </tr>
+            <tr>
+              <th scope="row">Заміна роз'єму зарядки</th>
+              <td>Якщо не заряджається або болтається</td>
+              <td class="price__cost"><b>від 500 грн</b></td>
+            </tr>
+            <tr>
+              <th scope="row">Відновлення даних</th>
+              <td>Фото, документи з несправного диска</td>
+              <td class="price__cost"><b>від 800 грн</b></td>
+            </tr>
+            <tr>
+              <th scope="row">Ремонт материнської плати</th>
+              <td>Після залиття, не вмикається</td>
+              <td class="price__cost"><b>від 1200 грн</b></td>
+            <tr>  
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЦІНОВІ ПАКЕТИ -->
+  <section class="section section--light" id="pricing">
+    <div class="container">
+      <h2 class="section__title">Пакети обслуговування</h2>
+      <p class="section__lead">Готові набори послуг для ноутбука.<br>Точну суму скажемо після безкоштовної діагностики.</p>
+
+      <div class="pricing__grid">
+        <article class="plan card">
+          <h3 class="plan__name">Базовий</h3>
+          <p class="plan__price"><small>від</small>350<span> ₴</span></p>
+          <ul class="plan__list">
+            <li>Безкоштовна діагностика</li>
+            <li>Встановлення Windows</li>
+            <li>Драйвери та базові програми</li>
+          </ul>
+          <a class="btn btn--ghost plan__btn" href="#contacts">Замовити базовий пакет</a>
+        </article>
+
+        <article class="plan plan--featured card">
+          <span class="plan__badge">Найпопулярніший</span>
+          <h3 class="plan__name">Повний догляд</h3>
+          <p class="plan__price"><small>від</small>650<span> ₴</span></p>
+          <ul class="plan__list">
+            <li>Безкоштовна діагностика</li>
+            <li>Чистка від пилу</li>
+            <li>Нова термопаста</li>
+            <li>Windows і драйвери</li>
+          </ul>
+          <a class="btn btn--accent plan__btn" href="#contacts">Замовити повний догляд</a>
+        </article>
+
+        <article class="plan card">
+          <h3 class="plan__name">Оновлення на SSD</h3>
+          <p class="plan__price"><small>від</small>700<span> ₴</span></p>
+          <ul class="plan__list">
+            <li>Заміна HDD на SSD</li>
+            <li>Чиста Windows на новому диску</li>
+            <li>Перенесення ваших файлів</li>
+          </ul>
+          <a class="btn btn--ghost plan__btn" href="#contacts">Замовити оновлення</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- СЕКЦІЯ З ФОНОВИМ ВІДЕО -->
+  <section class="hero-video">
+    <video class="hero-video__media"
+           src="video/laptop-repair.mp4"
+           poster="img/laptop-repair-poster.webp"
+           autoplay muted loop playsinline
+           preload="metadata"
+           aria-hidden="true"></video>
+    <div class="container hero-video__inner">
+      <h2 class="hero-video__title">Ремонтуємо акуратно — як для себе</h2>
+      <p class="hero-video__text">Розбираємо, чистимо й паяємо у своїй майстерні. Кожен етап виконує інженер, який потім простими словами пояснить, що саме було зламано.</p>
+      <a class="btn btn--primary btn--lg" href="#prices">Переглянути ціни</a>
+    </div>
+  </section>
+
+  <!-- ВІДГУКИ -->
+  <section class="section section--light" id="reviews">
+    <div class="container">
+      <h2 class="section__title">Відгуки клієнтів</h2>
+      <p class="section__lead">Що кажуть люди</p>
+
+      <div class="reviews">
+        <article class="review card">
+          <div class="stars">★★★★★</div>
+          <p>Ноутбук вважав мертвим. Хлопці за день його реанімували і ще й фото всі врятували. Дякую!</p>
+          <span class="review__name">Андрій К.</span>
+        </article>
+        <article class="review card">
+          <div class="stars">★★★★★</div>
+          <p>Швидко, чесно, без накруток ціни. Сказали суму заздалегідь і не змінили її. Раджу.</p>
+          <span class="review__name">Олена М.</span>
+        </article>
+        <article class="review card">
+          <div class="stars">★★★★★</div>
+          <p>Після чистки комп перестав гудіти як літак. Тепер у грі більше 100 fps.</p>
+          <span class="review__name">Максим Д.</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРО НАС + СВІТЛИЙ КВАДРАТ-ПЛЕЙСХОЛДЕР -->
+  <section class="section section--light section--last" id="about">
+    <div class="container about">
+      <div class="about__text">
+        <h2 class="section__title">Про нас</h2>
+        <p>Ми невелика майстерня, де техніку ремонтують інженери, а не адміністратори.</p>
+        <p>Працюємо понад 8 років і за цей час бачили більшість поломок, тож швидко знаходимо причину, а не міняємо деталі навмання.</p>
+        <p>Ми даємо гарантію на роботу і на деталі. Завжди пояснюємо простими словами, що саме зламалось і чому, а ціну називаємо до початку ремонту. Ви знаєте, за що платите, і не чуєте несподіваних доплат.</p>
+        <p>З вами говорить той, хто тримає в руках вашу техніку.</p>
+      </div>
+
+      <form class="form" id="contacts" action="https://formspree.io/f/YOUR_FORM_ID" method="post" enctype="multipart/form-data">
+        <h2 class="form__title">Залишити заявку</h2>
+
+        <fieldset>
+          <legend>Ваші контакти</legend>
+
+          <div class="field">
+            <label for="f-name">Ім'я</label>
+            <input type="text" id="f-name" name="name" required minlength="2" maxlength="60" autocomplete="name">
+          </div>
+
+          <div class="field">
+            <label for="f-phone">Телефон</label>
+            <input type="tel" id="f-phone" name="phone" required pattern="\+?[0-9\s\(\)\-]{10,18}" title="Номер телефону, наприклад +38 067 123 45 67" autocomplete="tel">
+          </div>
+
+          <div class="field">
+            <label for="f-email">Електронна пошта</label>
+            <input type="email" id="f-email" name="email" autocomplete="email">
+          </div>
+
+          <div class="field">
+            <span class="field__label" id="contact-way">Як з вами зв'язатися</span>
+            <div class="choices" role="radiogroup" aria-labelledby="contact-way">
+              <div class="choice">
+                <input type="radio" id="f-way-call" name="contact_way" value="Дзвінок" checked>
+                <label for="f-way-call">Дзвінок</label>
+              </div>
+              <div class="choice">
+                <input type="radio" id="f-way-viber" name="contact_way" value="Viber">
+                <label for="f-way-viber">Viber</label>
+              </div>
+              <div class="choice">
+                <input type="radio" id="f-way-mail" name="contact_way" value="Пошта">
+                <label for="f-way-mail">Пошта</label>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Про ноутбук</legend>
+
+          <div class="field">
+            <label for="f-device">Яка послуга потрібна</label>
+            <select id="f-device" name="service" required>
+              <option value="">Оберіть послугу</option>
+              <option value="Діагностика">Діагностика ноутбука</option>
+              <option value="Чистка і термопаста">Чистка від пилу + нова термопаста</option>
+              <option value="Windows і драйвери">Встановлення Windows + драйвери</option>
+              <option value="HDD на SSD">Заміна HDD на SSD</option>
+              <option value="Клавіатура або матриця">Заміна клавіатури або матриці</option>
+              <option value="Роз'єм зарядки">Заміна роз'єму зарядки</option>
+              <option value="Відновлення даних">Відновлення даних</option>
+              <option value="Материнська плата">Ремонт материнської плати</option>
+              <option value="Інше">Інше / не знаю, що зламалось</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="f-date">Коли зручно принести</label>
+            <input type="date" id="f-date" name="visit_date">
+          </div>
+
+          <div class="field">
+            <label for="f-problem">Опишіть проблему</label>
+            <textarea id="f-problem" name="problem" rows="4" required minlength="10" maxlength="1000"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="f-photo">Фото поломки (необов'язково)</label>
+            <input type="file" id="f-photo" name="photo" accept="image/*">
+          </div>
+        </fieldset>
+
+        <!-- Пастка для ботів: людина це поле не бачить і не заповнює -->
+        <div class="hp" aria-hidden="true">
+          <label for="f-website">Не заповнюйте це поле</label>
+          <input type="text" id="f-website" name="_gotcha" tabindex="-1" autocomplete="off">
+        </div>
+
+        <div class="check">
+          <input type="checkbox" id="f-agree" name="agree" value="yes" required>
+          <label for="f-agree">Погоджуюся на обробку моїх персональних даних для відповіді на заявку</label>
+        </div>
+
+        <button type="submit" class="btn btn--primary btn--lg form__submit">Надіслати заявку</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ФУТЕР -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <h4>Телефон</h4>
+        <a href="tel:+380000000000">+38 (000) 000-00-00</a>
+        <a href="tel:+380000000000">+38 (000) 000-00-00</a>
+      </div>
+      <div>
+        <h4>Пошта</h4>
+        <a href="mailto:info@example.com">info@example.com</a>
+      </div>
+      <div>
+        <h4>Адреса</h4>
+        <p>м. Львів, вул. Пулюя 69</p>
+      </div>
+      <div>
+        <h4>Графік і месенджери</h4>
+        <p>Пн–Сб: 10:00–19:00</p>
+        <a href="viber://chat?number=%2B380000000000">Viber</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- СКРИПТ ЩОБ МЕНЮ ЗАКРИВАЛОСЬ ПРИ КЛІКУ -->
+  <script>
+    document.querySelectorAll('.nav a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('burger-toggle').checked = false;
+      });
+    });
+  </script>
+
+</body>
+</html>
